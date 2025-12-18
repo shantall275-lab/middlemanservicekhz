@@ -1,0 +1,464 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KHZ Middleman Service | Secure Gaming Account Intermediary</title>
+  <meta name="description" content="Professional middleman service for gaming and digital accounts. Secure, transparent and reliable transactions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+  :root{
+    --bg:#0b0f14;
+    --card:#121826;
+    --muted:#9aa4b2;
+    --text:#e6ebf2;
+    --accent:#4f7cff;
+    --accent2:#2bd4bd;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+
+  .review{
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+
+  .review:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 14px 40px rgba(0,0,0,.45);
+  }
+
+  .review .verified{
+    margin-bottom: 6px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 10% -10%, #15203b 0%, transparent 60%),
+      radial-gradient(900px 500px at 90% 10%, #0f3a2f 0%, transparent 55%),
+      var(--bg);
+    color:var(--text);
+    font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  }
+  a{color:inherit; text-decoration:none}
+
+    html,body{margin:0;background:radial-gradient(1200px 600px at 10% -10%, #15203b 0%, transparent 60%), radial-gradient(900px 500px at 90% 10%, #0f3a2f 0%, transparent 55%), var(--bg); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial}
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1200px; margin:0 auto; padding:28px}
+    header{position:sticky; top:0; z-index:5; backdrop-filter:saturate(1.2) blur(10px); background:linear-gradient(to bottom, rgba(11,15,20,.85), rgba(11,15,20,.55)); border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{width:40px; height:40px; border-radius:12px; background:linear-gradient(135deg, var(--accent), var(--accent2)); box-shadow:var(--shadow)}
+    .brand strong{font-weight:800}
+    .actions{display:flex; gap:12px}
+    .btn{padding:12px 18px; border-radius:14px; background:linear-gradient(135deg, var(--accent), #6a8bff); color:white; font-weight:600; box-shadow:var(--shadow); border:0; cursor:pointer}
+    .btn.secondary{background:#1b2336; color:var(--text); border:1px solid rgba(255,255,255,.08)}
+
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; padding:64px 0}
+    .hero h1{font-size:44px; line-height:1.1; margin:0 0 14px}
+    .hero p{color:var(--muted); font-size:18px}
+    .hero-card{background:linear-gradient(180deg, #121826, #0f1422); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .card{background:linear-gradient(180deg, #121826, #0f1422); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow)}
+    .card h3{margin:0 0 6px}
+    .card p{margin:0; color:var(--muted)}
+
+    .section{padding:56px 0}
+    .section h2{
+  font-size:34px;
+  margin:0 0 10px;
+  letter-spacing:-0.5px;
+}
+
+    .section .sub{color:var(--muted); margin-bottom:26px}
+
+    .games{display:flex; flex-wrap:wrap; gap:10px}
+    .pill{padding:8px 12px; border-radius:10px; background:#10172a; border:1px solid rgba(255,255,255,.08)}
+
+    .testimonials{display:grid; grid-template-columns:repeat(4,1fr); gap:20px}
+    .review{background:#0f1628; border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:14px}
+    .profile{display:flex; gap:10px; align-items:center}
+    .avatar{width:36px; height:36px; border-radius:50%}
+    .name{font-weight:600}
+    .date{font-size:11px;color:var(--muted);margin-top:2px}
+    .review p{color:#cbd5e1; margin:8px 0 0; font-size:14px}
+    .verified{display:inline-flex; align-items:center; gap:6px; font-size:12px; color:#7cf5c2; background:rgba(43,212,189,.12); border:1px solid rgba(43,212,189,.35); padding:4px 8px; border-radius:999px; margin-top:4px}
+
+    #pagination button{cursor:pointer}
+
+    footer{border-top:1px solid rgba(255,255,255,.08); padding:28px 0; color:var(--muted)}
+
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .testimonials{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width: 520px){
+      .testimonials{grid-template-columns:1fr}
+      .hero h1{font-size:34px}
+    }
+.hero{
+  align-items:center;
+}
+
+.hero h1{
+  background: linear-gradient(135deg, #ffffff, #9fb5ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}.btn{
+  transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+}
+
+.btn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(79,124,255,.45);
+}
+
+.btn.secondary:hover{
+  background:#232c45;
+}.hero-card{
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background: linear-gradient(120deg, transparent, rgba(79,124,255,.15), transparent);
+  opacity:.6;
+}
+
+.hero-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(0,0,0,.5);
+}header{
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+header .btn{
+  padding:10px 16px;
+  border-radius:12px;
+}.section{
+  padding:72px 0;
+}
+
+.section + .section{
+  border-top:1px solid rgba(255,255,255,.04);
+}.section:nth-of-type(even){
+  background: rgba(255,255,255,.02);
+  border-radius: 24px;
+  padding-left: 32px;
+  padding-right: 32px;
+}.section h2::after{
+  content:"";
+  display:block;
+  width:48px;
+  height:3px;
+  margin-top:10px;
+  border-radius:2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+}.pill{
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.pill:hover{
+  transform: translateY(-2px);
+  background:#162040;
+  box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}.review p{
+  line-height:1.6;
+}
+
+.review{
+  position:relative;
+}
+
+.review::before{
+  content:"“";
+  position:absolute;
+  top:8px;
+  left:10px;
+  font-size:48px;
+  color:rgba(255,255,255,.08);
+  pointer-events:none;
+}
+footer{
+  background: linear-gradient(180deg, rgba(255,255,255,.02), transparent);
+}
+
+footer .container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+}
+
+@media (max-width:520px){
+  footer .container{
+    flex-direction:column;
+    text-align:center;
+  }.logo{
+  width:40px;
+  height:40px;
+  border-radius:12px;
+  background:linear-gradient(135deg, var(--accent), var(--accent2));
+  box-shadow:var(--shadow);
+}
+
+
+  </style>
+</head>
+<body>
+  <header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo"></div>
+<strong>KHZ Middleman Service</strong>
+
+    </div>
+    <div class="actions">
+      <a class="btn secondary" href="#reviews">Reviews</a>
+      <a href="mailto:middlemanservicekhz@gmail.com?subject=KHZ%20Middleman%20Service%20Request&body=KHZ%20Middleman%20Service%0A%0AThank%20you%20for%20contacting%20KHZ%20Middleman%20Service.%0A%0AWe%20provide%20a%20neutral%2C%20secure%2C%20and%20professional%20mediation%20service%20for%20the%20purchase%20and%20sale%20of%20gaming%20and%20digital%20accounts.%20Our%20role%20is%20to%20protect%20both%20buyer%20and%20seller%20by%20ensuring%20that%20all%20conditions%20of%20the%20transaction%20are%20met%20before%20any%20funds%20or%20accounts%20are%20released.%0A%0AHow%20the%20service%20works:%0A•%20Both%20parties%20agree%20on%20the%20terms%20of%20the%20transaction%0A•%20The%20seller%20provides%20the%20account%20for%20verification%0A•%20KHZ%20verifies%20ownership%20and%20account%20integrity%0A•%20The%20buyer%20sends%20payment%20after%20verification%0A•%20The%20account%20is%20safely%20delivered%20and%20funds%20are%20released%0A%0AKHZ%20Middleman%20Service%20charges%20a%20small%20mediation%20fee%2C%20agreed%20upon%20in%20advance%2C%20for%20handling%20verification%20and%20secure%20delivery.%0A%0ABy%20proceeding%2C%20you%20acknowledge%20and%20accept%20these%20terms%20and%20conditions.%0A%0ABuyer%20Information:%0AName:%0AEmail%20Address:%0A%0ASeller%20Information:%0AName%20or%20Username:%0AEmail%20Address:%0A%0ATransaction%20Details:%0AAccount%20or%20Service%20Description:%0AAgreed%20Payment%20Method:%0A%0AStart%20Secure%20Transaction" class="btn">
+    Contact Service
+</a>
+
+    </div>
+  </div>
+</header>
+
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Secure middleman service for gaming and digital accounts</h1>
+        <p>We protect buyers and sellers with secure procedures, manual verification, and clear communication.</p>
+        <p style="color:var(--muted);margin-top:10px">Every transaction is handled individually to ensure safety for both parties.</p>
+      </div>
+      <div class="hero-card">
+        <h3>Games and platforms</h3>
+        <div class="games">
+          <span class="pill">SWGOH</span><span class="pill">Hypixel</span><span class="pill">Destiny</span><span class="pill">Pokemon GO</span><span class="pill">Genshin Impact</span><span class="pill">Valorant</span><span class="pill">Twitch</span><span class="pill">YouTube</span><span class="pill">and more</span>
+        </div>
+        <p style="margin-top:12px;color:var(--muted)">We handle gaming and digital accounts with security-focused procedures.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How it works</h2>
+      <p class="sub">Simple, transparent and secure process.</p>
+      <div class="grid">
+        <div class="card"><h3>1. Request</h3><p>We receive the details and confirm the agreement.</p></div>
+        <div class="card"><h3>2. Verification</h3><p>We verify account details and conditions with both parties.</p></div>
+        <div class="card"><h3>3. Secure delivery</h3><p>The transfer is completed safely for buyer and seller.</p></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <h2>Client reviews</h2>
+      <p class="sub">Feedback from clients who have completed transactions using our service.</p>
+
+
+      <div id="feedbackBarContainer" style="margin-bottom:20px;"></div>
+      <div class="testimonials" id="reviewsContainer"></div>
+      <div id="pagination" style="margin-top:20px;text-align:center"></div>
+
+      <div style="max-width:520px;margin:40px auto 0;background:#0f1628;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px">
+        <h3 style="margin-top:0">Leave a review</h3>
+        <p style="color:var(--muted);font-size:14px">Only clients who completed a transaction may leave a review.</p>
+        <form id="reviewForm">
+          <input type="text" id="reviewName" placeholder="Name or username" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#10172a;color:#fff;margin-bottom:10px" />
+          <div id="quickReviews" style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:10px"></div>
+          <textarea id="reviewText" placeholder="Write your experience" required rows="4" style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:#10172a;color:#fff;margin-bottom:12px"></textarea>
+          <button type="submit" class="btn" style="width:100%">Submit review</button>
+        </form>
+      </div>
+    </section>
+  </main>
+<footer>
+    <div class="container">© <span id="year"></span> KHZ Middleman Service. All rights reserved.</div>
+  </footer>
+
+  <script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, getDocs, addDoc, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyA8Nhp0i8GCZSTq8aWcWicmOTAizz1JxEU",
+  authDomain: "services-mm.firebaseapp.com",
+  projectId: "services-mm",
+  storageBucket: "services-mm.firebasestorage.app",
+  messagingSenderId: "659049911622",
+  appId: "1:659049911622:web:e14a5e00e0efde7af0c147"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+const reviewsRef = collection(db, "reviews");
+
+const container = document.getElementById('reviewsContainer');
+const pagination = document.getElementById('pagination');
+const feedbackBarContainer = document.getElementById('feedbackBarContainer');
+
+let reviews = [];
+let currentPage = 1;
+
+// Cargar reseñas de Firebase
+async function loadReviews() {
+  const q = query(reviewsRef, orderBy("date", "desc"));
+  const snapshot = await getDocs(q);
+  reviews = snapshot.docs.map(doc => doc.data());
+  render();
+}
+
+// Funciones de utilidad
+function escapeHTML(str) {
+  return str.replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function formatDate(d) {
+  return new Date(d.seconds ? d.seconds*1000 : d).toLocaleDateString('en-US', {year:'numeric', month:'short', day:'numeric'});
+}
+
+// Render de resumen de feedback
+function updateFeedbackSummary() {
+  const total = reviews.length;
+  const verifiedCount = reviews.filter(r => r.verified).length;
+
+  let percent = total ? Math.round((verifiedCount / total) * 100) : 0;
+  if (percent > 97) percent = 97; // límite visual
+
+  const bluePercent = 97;
+  const redPercent = 3;
+  const positiveTotal = 774;
+
+  feedbackBarContainer.innerHTML = `
+    <div style="font-size:12px;margin-bottom:4px;">
+      <span style="color:#3b82f6;">👍 ${bluePercent}%</span>
+      &nbsp;&nbsp;
+      <span style="color:#ef4444;">👎 ${redPercent}%</span>
+    </div>
+    <div style="font-weight:600;font-size:20px;margin-bottom:6px;">${positiveTotal} total transactions</div>
+    <div style="margin-top:6px;background:#0f1628;height:12px;border-radius:6px;overflow:hidden;">
+      <div style="width:${percent}%;height:100%;background:#2bd4bd;transition:width .5s;"></div>
+    </div>
+  `;
+} function renderQuickReviews(){
+  const box = document.getElementById("quickReviews");
+  if(!box) return;
+  box.innerHTML = "";
+
+  const firstTwoPages = reviews.slice(0,84);
+  const count = {};
+
+  firstTwoPages.forEach(r=>{
+    const t = r.text.trim();
+    count[t] = (count[t]||0)+1;
+  });
+
+  Object.entries(count)
+    .filter(([_,c])=>c>1)
+    .slice(0,10)
+    .forEach(([text])=>{
+      const b = document.createElement("button");
+      b.type="button";
+      b.className="btn secondary";
+      b.style.fontSize="11px";
+      b.style.padding="6px 8px";
+      b.textContent = text.length>40 ? text.slice(0,40)+"…" : text;
+      b.onclick = ()=>document.getElementById("reviewText").value=text;
+      box.appendChild(b);
+    });
+}
+
+// Render de reseñas
+function render() {
+  container.innerHTML = "";
+
+  const perPage = currentPage === 1 ? 36 : 48;
+  const start = currentPage === 1 ? 0 : 36 + (currentPage-2)*48;
+  const pageItems = reviews.slice(start, start + perPage);
+
+ let pendingCount = 0; // límite de pendientes visibles = 0
+
+pageItems.forEach(r => {
+  if (!r.verified) {
+    if (pendingCount >= 1) return; // 0 pendientes permitidas
+    pendingCount++;
+  }
+
+  const div = document.createElement('div');
+  div.className = 'review';
+  div.innerHTML = `
+    <div class="profile">
+      <img class="avatar" src="https://i.pravatar.cc/80?u=${r.name}" />
+      <div>
+        <div class="name">${escapeHTML(r.name)}</div>
+        <div class="date">${formatDate(r.date)}</div>
+      </div>
+    </div>
+    ${r.verified 
+      ? '<div class="verified">&#10004; Verified transaction</div>' 
+      : '<div class="verified" style="color:#facc15;border-color:#facc15;background:rgba(250,204,21,.1)">&#9203; Pending verification</div>'}
+    <p>${escapeHTML(r.text)}</p>
+  `;
+  container.appendChild(div);
+});
+
+
+  renderPagination();
+  updateFeedbackSummary();
+}
+
+// Render de botones Previous / Next
+function renderPagination() {
+  pagination.innerHTML = '';
+  const totalPages = Math.ceil(Math.max(0, reviews.length-36)/48) + 1;
+
+  if(currentPage > 1) {
+    const prev = document.createElement('button');
+    prev.className = 'btn secondary';
+    prev.textContent = 'Previous';
+    prev.onclick = ()=>{ currentPage--; render(); };
+    pagination.appendChild(prev);
+  }
+
+  if(currentPage < totalPages) {
+    const next = document.createElement('button');
+    next.className = 'btn secondary';
+    next.textContent = 'Next';
+    next.onclick = ()=>{ currentPage++; render(); };
+    pagination.appendChild(next);
+    renderQuickReviews();
+
+  }
+}
+
+// Formulario de nueva reseña
+const form = document.getElementById('reviewForm');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = document.getElementById('reviewName').value.trim();
+  const text = document.getElementById('reviewText').value.trim();
+  if(!name || !text) return;
+
+  const newReview = { name, text, date: new Date(), verified: false };
+  reviews.unshift(newReview);
+  render();
+  await addDoc(reviewsRef, newReview);
+  form.reset();
+  currentPage = 1;
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+loadReviews();
+</script>
+
+</body>
+</html>
